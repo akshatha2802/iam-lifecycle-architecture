@@ -65,3 +65,8 @@ Authoritative Source (HR / ServiceNow)
 - Risk-based access provisioning
 - Automated role mining
 - Identity threat detection integration
+
+## Architecture Diagram
+See the lifecycle architecture diagram in:
+IAM_Lifecycle_Architecture_Diagram.pptx
+
